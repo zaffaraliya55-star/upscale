@@ -1,0 +1,333 @@
+*{
+  padding:0;
+  margin: 0;
+}
+
+
+
+.container{
+  background-color: rgb(65, 65, 172);
+  position: fixed;
+  width:100vw;
+}
+li{
+  display: inline-flex;
+  text-decoration: none;
+  color: white;
+  margin-left: 4vw;
+ 
+
+}
+a{
+  text-decoration: none;
+  color: white;
+ 
+}
+.nav{
+  position: absolute;
+  top: 2vw;
+  background-color: rgba(0, 0, 0, 0.664);
+  width: 100vw;
+  height: 4vw;
+  position: fixed;
+}
+select{margin-left: 4vw;
+  padding: 1vw;
+}
+.up{
+font-size: 2vw;
+text-decoration: none;
+}
+.image {
+    background-color: rgba(0, 0, 0, 0.562);
+    width: 100%;
+    height: 50vw;
+    position: absolute;
+      top: 6vw;
+}
+button{
+  position: absolute;
+  left: 79vw;
+  top: 1vw;
+padding: 1vw;
+padding-bottom:-1;
+  background-color: blue;
+  color: white;
+}
+.para{
+  text-align: center;
+  position: absolute;
+  top: 29vw;
+  left: 20vw;
+  font-size:2vw;
+
+
+}
+.h2{
+  
+  position: absolute;
+  top: 22vw;
+  left: 20vw;
+ font-size: 4vw;
+  text-decoration: 9px underline rgba(0, 0, 255, 0.589);
+}
+li:hover{
+  text-decoration: 4px underline blue;
+transform: translateX(10%);
+transition-property: all;
+transition-duration: 1s;
+transition-timing-function: ease-in-out;
+}
+.fa-angle-right{
+  position: absolute;
+  top: 22vw;
+  left: 90vw;
+  background-color: rgba(0, 0, 0, 0.216);
+  border-radius: 90px;
+  font-size: 5vw;
+}
+
+.fa-angle-left{
+  position: absolute;
+  top: 22vw;
+  right: 90vw;
+
+  background-color: rgba(0, 0, 0, 0.212);
+  border-radius: 90px;
+  font-size: 5vw;
+}
+.cont1{
+  border: 2px solid rgb(137, 184, 216);
+  text-align: center;
+  width:40vw;
+height: 20vw;
+
+
+}
+
+.cont2{
+  border: 2px solid rgb(137, 184, 216);
+  text-align: center;
+  width:40vw;
+  height: 20vw;
+ margin-left: 50vw;
+margin-top: 30px;
+
+}
+
+.cont3{
+  border: 2px solid rgb(137, 184, 216);
+  text-align: center;
+  width:40vw;
+  height: 20vw;
+  font-size: -1vw;
+
+}
+.container2{
+  width:45vw;
+border: 2px solid rgba(128, 128, 128, 0.623);
+letter-spacing: 1px;
+border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.986);
+ text-align: center;
+display: inline-flex;
+flex-direction: column-reverse;
+  animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+
+
+}
+
+.container3{
+  width: 45vw;
+border: 2px solid rgba(128, 128, 128, 0.623);
+  background-color: rgba(251, 252, 252, 0.986);
+ text-align: center;
+letter-spacing: 1px;
+border-radius: 5px;
+display: inline-flex;
+flex-direction: column-reverse;
+align-content: flex-end;
+animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+
+
+}
+
+  
+
+.container4{
+  width: 45vw;
+margin-top: 2px;
+border: 2px solid rgba(128, 128, 128, 0.623);
+border-radius: 5px;
+animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+  background-color: rgba(251, 252, 252, 0.986);
+ text-align: center;
+letter-spacing: 1px;
+
+letter-spacing: 1px;
+display: inline-flex;
+flex-direction: column-reverse;
+align-content: flex-end;
+
+
+}
+
+.container5{
+  width: 45vw;
+margin-top: 2px;
+border: 2px solid rgba(128, 128, 128, 0.623);
+letter-spacing: 1px;
+  background-color: rgba(251, 252, 252, 0.986);
+ text-align:justify;
+border-radius: 5px;
+animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+display: inline-flex;
+flex-direction: column-reverse;
+align-content: flex-end;
+}
+.bold{
+  color: blue;
+ font-size: 30px;
+
+}
+
+  
+
+
+.container2:hover,.container3:hover,.container4:hover,.container5:hover{
+transform:translatex(10%);
+
+  border: 2px solid rgb(11, 24, 206);
+
+animation-name: aliya;
+animation-timing-function: ease-in-out;
+animation-duration: 2s;
+animation-iteration-count: infinite;
+animation-direction: alternate-reverse;
+
+}
+@keyframes aliya{
+  from{
+    opacity: 1;
+transform: translatey(10%);
+}
+  to{
+    opacity:01;
+transform:translatez(10%) ;
+
+  }
+}
+
+.h1{
+  background-color: none;
+  text-transform: capitalize;
+
+
+}
+.content{
+font-size:2px;
+display: block;
+}
+.para2{
+  display: block;
+}
+b{
+  text-transform: capitalize;
+  text-align: center;
+
+  
+}
+strong{
+  text-transform: capitalize;
+  text-decoration: underline blue;
+  
+animation: slide-up 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+
+}
+.bg{
+  background-color:rgba(128, 128, 128, 0.288);
+  margin-top: 20px;
+  text-align:center;
+ width: auto;
+ 
+font-size:30px;
+height: 900vh;  
+animation: slide-up 2s ease-in-out;
+animation-fill-mode:both;
+animation-delay: 0.5s;
+}
+.lap{
+display: block;
+margin: auto;
+width: 89vw;
+height: 50vw;
+object-fit: cover;
+animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+margin-top: 12px;
+border-radius: 20px;
+}
+
+@keyframes aliya1{
+  from{
+    opacity: 0;
+transform: translatey(50px);
+  }
+  to{
+    opacity: 1;
+    transform: translatey(0);
+  }
+}
+.num{
+margin-left: 11px;
+color: blue;
+}
+.box1{
+  color: black;
+  font-size: 20px;
+
+margin-left: 11px;
+
+}
+.border{
+background-color: white;
+width: 60vw;
+height: 10vw;
+margin-left:200px;
+border-radius: 6px;
+box-shadow: 4px 4px 4px black;
+}
+
+.center:hover{
+  
+animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+}
+
+.center{
+  
+animation:  aliya1 2s ease-in-out;
+animation-fill-mode: both;
+animation-delay: 0.5s;
+}
+.build{
+  font-size:30px;
+  color: black;
+  
+
+}
+
+
+
